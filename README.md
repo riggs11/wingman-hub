@@ -35,7 +35,7 @@ Removing a mod never deletes it. The files are moved to a folder you can get the
 **Flying with the map**
 1. Start Wingman and join a Nuclear Escalation match. The map finds you by itself.
 2. Pick the scenario that fits your match's battle rating, so the SAM ranges are right.
-3. After the match, open **Debrief**. It needs match recording, which is off until you turn it on.
+3. After the match, open **Debrief**. It needs match recording, which is off until you turn on **Record my matches** in Settings.
 
 <h2><img src="art/h_road.jpg" alt="Roadmap" width="100%"></h2>
 
@@ -44,6 +44,7 @@ Removing a mod never deletes it. The files are moved to a folder you can get the
 - [x] Home page with news, videos and skins of the month
 - [x] Callouts, floating window and match debrief
 - [x] Mod previews, profiles and debrief history
+- [x] Installer and updates inside the app
 - [ ] First public release
 
 There are no dates yet. It comes out when it's ready.
@@ -52,6 +53,10 @@ There are no dates yet. It comes out when it's ready.
 
 **Where can I download it?**<br>
 Nowhere yet. When it's released, you'll find it here on this page.
+
+**How will I install it?**<br>
+With one Setup file. It adds Wingman to your Start menu, needs no administrator rights, and you can remove it like any other
+app in Windows settings.
 
 **How will I get updates?**<br>
 In the app. Settings shows when a new version is out, and it installs when you press the button. You never have to come back here.
