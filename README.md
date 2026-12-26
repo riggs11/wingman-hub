@@ -15,11 +15,11 @@ match on a second screen, and looks back at how you flew. It is made by Deck Cre
 | | |
 |---|---|
 | **Home** | War Thunder news, videos and the best skins on War Thunder Live |
-| **Mods** | Drop in a skin or sound mod and Wingman installs it. Turn mods on and off, see their details, or make a package to share your own |
+| **Mods** | Drop in a skin or sound mod, look at it first, then install it. Turn mods on and off, save a whole setup as a profile, or make a package to share your own |
 | **Nuclear Escalation** | A live map with you and your team, known sites and how far their SAMs reach |
 | **Callouts** | Spoken warnings about your own plane, such as low fuel or losing speed. You can record them in your own voice |
 | **Floating window** | Your flight data on top of the game, with a small map one key away |
-| **Debrief** | What went well in a match and what to work on |
+| **Debrief** | What went well in a match and what to work on, with a history to see if you're getting better |
 
 <p align="center"><img src="art/map.jpg" alt="The Nuclear Escalation map with sites marked for both sides" width="100%"></p>
 
@@ -27,7 +27,7 @@ match on a second screen, and looks back at how you flew. It is made by Deck Cre
 
 **Installing a mod**
 1. Drag a `.zip`, `.7z` or `.rar` onto Wingman.
-2. It finds your game, works out what the mod is and installs it.
+2. It finds your game, works out what the mod is and shows you its pictures. Press **Install** if you like it.
 3. Skins: choose yours in the hangar under **Customization > User skins**. Sound mods: close War Thunder before you install.
 
 Removing a mod never deletes it. The files are moved to a folder you can get them back from.
@@ -43,6 +43,7 @@ Removing a mod never deletes it. The files are moved to a folder you can get the
 - [x] Mod manager for skins and sound mods
 - [x] Home page with news, videos and skins of the month
 - [x] Callouts, floating window and match debrief
+- [x] Mod previews, profiles and debrief history
 - [ ] First public release
 
 There are no dates yet. It comes out when it's ready.
@@ -50,7 +51,10 @@ There are no dates yet. It comes out when it's ready.
 <h2><img src="art/h_faq.jpg" alt="Questions" width="100%"></h2>
 
 **Where can I download it?**<br>
-Nowhere yet. When it's released, you'll find it here.
+Nowhere yet. When it's released, you'll find it here on this page.
+
+**How will I get updates?**<br>
+In the app. Settings shows when a new version is out, and it installs when you press the button. You never have to come back here.
 
 **Is it allowed in War Thunder?**<br>
 Only Gaijin can answer that, and we don't know just yet.
@@ -78,4 +82,4 @@ Yes. Add a name, text, main picture and small logo, then press **Make package**.
 - **Skins** on the home page are the work of their authors on War Thunder Live. Each one links to its author's post.
 - **Wingman:** [Deck Crew](https://www.deckcrewteam.org/)
 
-<sub>Wingman is a fan project and isn't made or approved by Gaijin. This repository holds the list of skins, videos and news shown on Wingman's home page.</sub>
+<sub>Wingman is a fan project and isn't made or approved by Gaijin.</sub>
