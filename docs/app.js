@@ -94,6 +94,6 @@ async function load() {
 addEventListener("beforeunload", e => { if (changed) e.preventDefault(); });
 (async () => {
     try { await load(); msg(""); } catch (e) { return msg(e.message, true); }
-    try { best = (await (await fetch(`https://raw.githubusercontent.com/${REPO}/main/docs/top.json`)).json()).skins; draw(); }
+    try { best = (await (await fetch(`https://raw.githubusercontent.com/${REPO}/main/docs/top.json`, { cache: "no-store" })).json()).skins; draw(); }
     catch { msg("Couldn't load this month's skins. Everything else works.", true); }
 })();
