@@ -7,7 +7,8 @@ match on a second screen, and looks back at how you flew. It is made by Deck Cre
 
 > **Not released yet.** We are still building and testing it, so there is no download here yet.
 
-<p align="center"><img src="art/home.jpg" alt="Wingman's home page with the best skins of the month, War Thunder news and a place to drop mods" width="100%"></p>
+<p align="center"><img src="art/clip.gif" alt="A short tour: Wingman's home page, installing a mod by dropping it in, and the map following a flight" width="100%"></p>
+<p align="center"><sub>A recorded match, played back faster than real time.</sub></p>
 
 <h2><img src="art/h_does.jpg" alt="What it does" width="100%"></h2>
 
@@ -36,7 +37,44 @@ Removing a mod never deletes it. The files are moved to a folder you can get the
 2. Pick the scenario that fits your match's battle rating, so the SAM ranges are right.
 3. After the match, open **Debrief**. It needs match recording, which is off until you turn it on.
 
-<h2><img src="art/h_credits.jpg?2" alt="Credits" width="100%"></h2>
+<h2><img src="art/h_road.jpg" alt="Roadmap" width="100%"></h2>
+
+- [x] Live map with your plane, your team and known sites
+- [x] Mod manager for skins and sound mods
+- [x] Home page with news, videos and skins of the month
+- [x] Callouts, floating window and match debrief
+- [ ] Test the release version in real matches
+- [ ] Check it with Gaijin support
+- [ ] First public release
+
+There are no dates yet. It comes out when it's ready.
+
+<h2><img src="art/h_faq.jpg" alt="Questions" width="100%"></h2>
+
+**Where can I download it?**<br>
+Nowhere yet. When it's released, you'll find it here.
+
+**Is it allowed in War Thunder?**<br>
+Only Gaijin can answer that, and we will ask them before we release it. Wingman reads the data War Thunder itself shares on
+your PC (`localhost:8111`). It doesn't read or change the game's memory.
+
+**Does it change my game files?**<br>
+Only for mods you install. Skins go into the game's `UserSkins` folder and sound mods into its sound mod folder, and
+Wingman switches on the game's own setting for sound mods.
+
+**Which game mode is the map for?**<br>
+Nuclear Escalation. The mod manager and home page work whatever you play.
+
+**Do I need a second monitor?**<br>
+No. It's handy for the map, but the floating window can sit on top of the game in borderless mode.
+
+**Can I get a mod back after I remove it?**<br>
+Yes. Wingman moves removed mods to a folder instead of deleting them.
+
+**Can I package my own mod for it?**<br>
+Yes. Add a name, text, main picture and small logo, then press **Make package**.
+
+<h2><img src="art/h_credits.jpg?3" alt="Credits" width="100%"></h2>
 
 - **Original map:** [majorlier](https://github.com/majorlier), creator of the
   [Nuclear Thunder Interactive Map](https://majorlier.github.io/nuclear-thunder-interactive-map/). Wingman's map is a fork of it, used with permission.
