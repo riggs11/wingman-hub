@@ -43,8 +43,6 @@ Removing a mod never deletes it. The files are moved to a folder you can get the
 - [x] Mod manager for skins and sound mods
 - [x] Home page with news, videos and skins of the month
 - [x] Callouts, floating window and match debrief
-- [ ] Test the release version in real matches
-- [ ] Check it with Gaijin support
 - [ ] First public release
 
 There are no dates yet. It comes out when it's ready.
@@ -55,7 +53,7 @@ There are no dates yet. It comes out when it's ready.
 Nowhere yet. When it's released, you'll find it here.
 
 **Is it allowed in War Thunder?**<br>
-Only Gaijin can answer that, and we will ask them before we release it. Wingman reads the data War Thunder itself shares on
+Only Gaijin can answer that. Wingman reads the data War Thunder itself shares on
 your PC (`localhost:8111`). It doesn't read or change the game's memory.
 
 **Does it change my game files?**<br>
