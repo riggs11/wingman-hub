@@ -24,8 +24,8 @@ jobs:
           WHO: ${{ github.actor }}
           LOOK_UP_SKINS: ${{ github.event_name != 'push' }}
       - run: |
-          git config user.name "wingman-hub"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Wingman check"
+          git config user.email "check@wingman-hub.invalid" # no account, so it is not listed as a contributor
           git add -A hub.json last.json docs/top.json requests
           git diff --cached --quiet && exit 0
           git commit -q -F .message
