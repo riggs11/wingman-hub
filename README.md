@@ -53,8 +53,7 @@ There are no dates yet. It comes out when it's ready.
 Nowhere yet. When it's released, you'll find it here.
 
 **Is it allowed in War Thunder?**<br>
-Only Gaijin can answer that. Wingman reads the data War Thunder itself shares on
-your PC (`localhost:8111`). It doesn't read or change the game's memory.
+Only Gaijin can answer that, and we don't know just yet.
 
 **Does it change my game files?**<br>
 Only for mods you install. Skins go into the game's `UserSkins` folder and sound mods into its sound mod folder, and
