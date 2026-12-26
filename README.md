@@ -36,19 +36,11 @@ Removing a mod never deletes it. The files are moved to a folder you can get the
 2. Pick the scenario that fits your match's battle rating, so the SAM ranges are right.
 3. After the match, open **Debrief**. It needs match recording, which is off until you turn it on.
 
-<h2><img src="art/h_out.jpg" alt="What it leaves out" width="100%"></h2>
-
-- Enemy planes and units are never shown, tracked or called out.
-- It only reads what War Thunder shares on your own PC (`localhost:8111`). It doesn't read or change the game's memory.
-- Match recordings stay on your PC.
-
-Wingman is a fan project and isn't made or approved by Gaijin. Only Gaijin can say whether a tool is allowed.
-
-<h2><img src="art/h_credits.jpg" alt="Credits" width="100%"></h2>
+<h2><img src="art/h_credits.jpg?2" alt="Credits" width="100%"></h2>
 
 - **Original map:** [majorlier](https://github.com/majorlier), creator of the
   [Nuclear Thunder Interactive Map](https://majorlier.github.io/nuclear-thunder-interactive-map/). Wingman's map is a fork of it, used with permission.
 - **Skins** on the home page are the work of their authors on War Thunder Live. Each one links to its author's post.
 - **Wingman:** [Deck Crew](https://www.deckcrewteam.org/)
 
-<sub>This repository holds the list of skins, videos and news shown on Wingman's home page.</sub>
+<sub>Wingman is a fan project and isn't made or approved by Gaijin. This repository holds the list of skins, videos and news shown on Wingman's home page.</sub>
