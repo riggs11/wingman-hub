@@ -46,17 +46,6 @@
   },
   {
    "plane": "F-35A",
-   "name": "Felon Digital",
-   "author": "Reimeru",
-   "likes": 77,
-   "downloads": 1476,
-   "image": "https://cdn-live.warthunder.com/uploads/d5/92/b7/cd29694393d3e30d58f47b888259d2480c_lq/F-35A_19-5465_AGRS_FELON_DIGI_BANNER.png",
-   "small": "https://cdn-live.warthunder.com/uploads/d5/92/b7/cd29694393d3e30d58f47b888259d2480c_lq/F-35A_19-5465_AGRS_FELON_DIGI_BANNER.png",
-   "wide": false,
-   "url": "https://live.warthunder.com/post/1252724/en/"
-  },
-  {
-   "plane": "F-35A",
    "name": "65th Aggressor",
    "author": "teo_storm1",
    "likes": 97,
@@ -65,8 +54,48 @@
    "small": "https://cdn-live.warthunder.com/uploads/15/88/7d/ddbb5ed7b8386306573a6b8616b7d39f94_lq/Cover.jpg",
    "wide": true,
    "url": "https://live.warthunder.com/post/1250969/en/"
+  },
+  {
+   "plane": "J-35A",
+   "name": "Femme Soule",
+   "author": "ErikaErilienkov",
+   "likes": 107,
+   "downloads": 678,
+   "image": "https://cdn-live.warthunder.com/uploads/15/45/70/4766281ab3a694f31621de23353b71b72e_lq/Femme+Soule+J35.jpg",
+   "small": "https://cdn-live.warthunder.com/uploads/15/45/70/4766281ab3a694f31621de23353b71b72e_lq/Femme+Soule+J35.jpg",
+   "wide": false,
+   "url": "https://live.warthunder.com/post/1253466/en/"
   }
  ],
  "news": [],
- "videos": []
+ "videos": [
+  {
+   "id": "HQPsvi4cnXY",
+   "title": "'Spectre 35' Update Trailer / War Thunder",
+   "channel": "War Thunder. Official channel.",
+   "image": "https://i.ytimg.com/vi/HQPsvi4cnXY/maxresdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=HQPsvi4cnXY"
+  },
+  {
+   "id": "xy4fHPAkwQI",
+   "title": "THE [STOCK] F-35 GRIND WAS A STRESSFUL EXPERIENCE (Current toptier is wicked)",
+   "channel": "Trepkas",
+   "image": "https://i.ytimg.com/vi/xy4fHPAkwQI/maxresdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=xy4fHPAkwQI"
+  },
+  {
+   "id": "4X7nvLMNWao",
+   "title": "Dropping 4000lb Presents in War Thunder",
+   "channel": "TheCodMineMan",
+   "image": "https://i.ytimg.com/vi/4X7nvLMNWao/maxresdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=4X7nvLMNWao"
+  },
+  {
+   "id": "0TcbJLHJ6sA",
+   "title": "War Thunder: The Shooting Range | Episode 38",
+   "channel": "War Thunder. Official channel.",
+   "image": "https://i.ytimg.com/vi/0TcbJLHJ6sA/maxresdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=0TcbJLHJ6sA"
+  }
+ ]
 }
