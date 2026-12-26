@@ -39,7 +39,7 @@ def best_skins(pages=3):
                 continue
             im = p["images"][0]
             wide = im["width"] > im["height"]
-            url = f"https://live.warthunder.com/post/{int(p['id'])}/en/"
+            url = f"https://live.warthunder.com/post/{int(p['lang_group'])}/en/"
             out[url] = {"about": re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", " ", p["description"]))).strip()[:90],
                         "author": re.sub(r"@\w+$", "", p["author"]["nickname"]), "likes": p["likes"], "downloads": p.get("downloads") or 0,
                         "image": im["src"].replace("_lq/", "/") if wide else im["src"], "small": im["src"], "wide": wide, "url": url}
